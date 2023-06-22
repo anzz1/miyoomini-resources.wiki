@@ -1,0 +1,42 @@
+RTC (real time clock) can be very useful in games such as Pokémon.
+
+The Miyoo Mini plus's SOC, Sigmastar SSD202D, has a low power RTC built in, but it is not connected on the pcb (Pin 17).
+
+From the Datasheet:
+
+![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/cac07993-e925-41cd-9735-4ce799ac744c)
+![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/0177675a-5a61-4e58-a2b2-cff437bbedfc)
+![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/a9fd71ed-c68b-41ef-9551-74c868b4cd63)
+
+On the PCB:
+
+![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/e00fb57b-c2a5-40c3-9823-bd1ec1f6b681)
+
+The PMIC on the MM+ (AXP223) has an always-on voltage output for RTC applications that can supply up to 30mA (Pin 46):
+
+![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/60f5abb5-3eb7-411c-ba50-22b54ee013b7)
+![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/320a7743-700b-4255-a727-1ebac6ea77b5)
+![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/d0a251c7-0a35-4fc8-b4c5-39f572363660)
+
+Kyek has found these points where this 3V rail might be taken from:
+
+![image2](https://github.com/anzz1/miyoomini-resources/assets/6023076/422d4d62-990a-47dc-b3bc-dfc7989567df)
+
+He also traced what else is connected to this rail:
+
+![image1](https://github.com/anzz1/miyoomini-resources/assets/6023076/74fd4c14-e4b9-43c6-9ef2-fcca27685de5)
+
+
+Connecting VCC_RTC(AXP223) and AVDD_RCC(SSD202D) does in fact work, as the clock keeps going even if the device is turned off.
+
+This is how I connected them:
+
+![IMG_1432 - Kopie](https://github.com/anzz1/miyoomini-resources/assets/6023076/0a8ecc97-c6c8-4377-9b64-5dedcb762669)
+
+The pins on the SSD202D are tiny (.35mm pitch), experience in microsoldering and use of a microscope is adviced.
+
+It does have side effects, which need to be researched:
+
+* The green power LED is always on after the mod (I removed the LED from the board)
+* There is a constant power draw of 11.4mA (10.4mA without the LED)
+
