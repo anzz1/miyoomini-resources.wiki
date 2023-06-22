@@ -51,3 +51,8 @@ It does have side effects, which need to be researched:
 * The green power LED is always on after the mod (I removed the LED from the board)
 * There is a constant power draw of 11.4mA (10.4mA without the LED) 
 
+The RTC should only draw single-digit microamps, so it seems that the mod somehow forces other components on.
+
+As it stands, the mod is not easily done by an end user (especially soldering to pin 17 on SSD202D),  
+it might be possible to design a flex cable to easily interface with  pin 17 and make this accessible for everyone with a soldering iron.
+
