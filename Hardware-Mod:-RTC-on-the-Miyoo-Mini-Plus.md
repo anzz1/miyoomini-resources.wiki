@@ -18,6 +18,9 @@ Specs:
 On the PCB:  
 ![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/e00fb57b-c2a5-40c3-9823-bd1ec1f6b681)
 
+Pin 17 is connected to ground via a capacitor on the backside of the board:  
+![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/01ee4e48-d762-46d1-ace6-208372f333c9)
+
 The PMIC on the MM+ (AXP223) has an always-on voltage output for RTC applications that can supply up to 30mA (Pin 46):
 
 Specs:  
