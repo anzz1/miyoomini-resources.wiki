@@ -59,3 +59,4 @@ The RTC should only draw single-digit microamps, so it seems that the mod someho
 As it stands, the mod is not easily done by an end user (especially soldering to pin 17 on SSD202D),  
 it might be possible to design a flex cable to easily interface with  pin 17 and make this accessible for everyone with a soldering iron.
 
+_Thanks to everyone who was there holding my virtual hand while testing - tGecko_
