@@ -44,6 +44,9 @@ This is how I connected them:
 
 ![IMG_1432 - Kopie](https://github.com/anzz1/miyoomini-resources/assets/6023076/0a8ecc97-c6c8-4377-9b64-5dedcb762669)
 
+To make sure that OnionOS does not restore the time from currentTime.txt, I commented out line 538 of /.tmp_update/runtime.sh  
+`# date +%s -s @$currentTime`
+
 The pins on the SSD202D are tiny (.35mm pitch), experience in microsoldering and use of a microscope is advised.
 
 It does have side effects, which need to be researched:
