@@ -32,7 +32,7 @@ Pin list:
 Pinout:  
 ![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/d0a251c7-0a35-4fc8-b4c5-39f572363660)
 
-Kyek has found these points where this 3V rail might be taken from:
+[Kyek](https://github.com/duckyb) has found these points where this 3V rail might be taken from:
 
 ![image2](https://github.com/anzz1/miyoomini-resources/assets/6023076/422d4d62-990a-47dc-b3bc-dfc7989567df)
 
