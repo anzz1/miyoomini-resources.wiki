@@ -1,5 +1,17 @@
 # Adding RTC functionality to the Miyoo Mini Plus
 
+## Update 2023-08-19
+Proper RTC mod has been achieved by removing the SoC, then cutting a trace beneath the SoC that connects AVDD_RTC to VDD and then doing the mod.   
+No more LED lighting up or powering parts of the system. Current draw down to 33uA
+
+The need to remove the SoC makes the mod even less accessible for an average user.
+
+[Video of the mod process](https://www.youtube.com/watch?v=jeSDyQ2cRbY)
+
+
+
+***
+
 RTC (real time clock) can be very useful in games such as Pokémon.
 
 The Miyoo Mini plus's SOC, Sigmastar SSD202D, has a low power RTC built in, but it is not connected on the pcb (Pin 17).
