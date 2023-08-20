@@ -14,7 +14,7 @@ The need to remove the SoC makes the mod even less accessible for an average use
 
 RTC (real time clock) can be very useful in games such as Pokémon.
 
-The Miyoo Mini plus's SOC, Sigmastar SSD202D, has a low power RTC built in, but it is not connected on the pcb (Pin 17).
+The Miyoo Mini plus's SOC, Sigmastar SSD202D, has a low power RTC built in, ~~but it is not connected on the pcb (Pin 17).~~ which is connected to VDD underneath the SoC, so it only works when the device is on.
 
 From the Datasheet:
 
