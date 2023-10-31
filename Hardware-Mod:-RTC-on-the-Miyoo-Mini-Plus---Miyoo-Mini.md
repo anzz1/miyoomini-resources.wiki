@@ -1,4 +1,12 @@
-# Adding RTC functionality to the Miyoo Mini Plus
+# Adding RTC functionality to the Miyoo Mini Plus / Miyoo Mini
+
+## Update 2023-10-31
+Proper RTC mod has now also been achieved on the Miyoo Mini by adding a 3.3V LDO regulator to VBAT
+The SoC was removed and the trace cut in the same way as on the MMP
+
+![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/ca130c64-067e-4a18-915b-e97afca739b5)
+![image](https://github.com/anzz1/miyoomini-resources/assets/6023076/ee83dc18-98bb-4baa-9331-9c1fda8c6867)
+
 
 ## Update 2023-08-19
 Proper RTC mod has been achieved by removing the SoC, then cutting a trace beneath the SoC that connects AVDD_RTC to VDD and then doing the mod.   
